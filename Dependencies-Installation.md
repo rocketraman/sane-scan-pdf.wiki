@@ -32,7 +32,7 @@ sudo apt install \
   units
 ```
 
-Sources:
+## Sources:
 
 * @stevesimmons https://github.com/rocketraman/sane-scan-pdf/issues/14
 * @timcknowles https://github.com/rocketraman/sane-scan-pdf/issues/15
