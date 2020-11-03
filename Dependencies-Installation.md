@@ -14,7 +14,8 @@ sudo dnf install \
   util-linux \
   tesseract \
   parallel \
-  units
+  units \
+  bc
 ```
 
 ## Ubuntu / Debian
@@ -29,7 +30,8 @@ sudo apt install \
   util-linux \
   tesseract-ocr \
   parallel \
-  units
+  units \
+  bc
 ```
 
 ## Sources:
