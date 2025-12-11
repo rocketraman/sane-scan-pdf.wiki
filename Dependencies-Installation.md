@@ -15,7 +15,8 @@ sudo dnf install \
   tesseract \
   parallel \
   units \
-  bc
+  bc \
+  sane-frontends
 ```
 
 ## Ubuntu / Debian
@@ -31,7 +32,8 @@ sudo apt install \
   tesseract-ocr \
   parallel \
   units \
-  bc
+  bc \
+  sane
 ```
 
 ## Sources:
