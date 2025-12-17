@@ -36,6 +36,8 @@ sudo apt install \
   sane
 ```
 
+NOTE: `scanadf` appears to be missing from Ubuntu sane packages, starting from Plucky (Ubuntu 25.04). See [this upstream bug report](https://bugs.launchpad.net/ubuntu/+source/sane-frontends/+bug/2112497).
+
 ## Sources:
 
 * @stevesimmons https://github.com/rocketraman/sane-scan-pdf/issues/14
